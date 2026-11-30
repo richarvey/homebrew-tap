@@ -12,4 +12,4 @@ That installs the menu bar app and puts the `omnimem` command on your PATH. `bre
 
 Your memories live in `~/Library/Application Support/com.squarecows.OmniMem`, and uninstalling the cask leaves them there.
 
-The cask is rewritten by OmniMem's release job, so changes belong in [its source](https://github.com/richarvey/OmniMem/blob/main/scripts/homebrew-cask.py) rather than here.
+The cask is rewritten by OmniMem's release job, so a change made here is lost at the next release: it belongs in `scripts/homebrew-cask.py` in [OmniMem's repository](https://github.com/richarvey/OmniMem).
