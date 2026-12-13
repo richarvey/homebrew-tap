@@ -1,6 +1,6 @@
 cask "omnimem" do
-  version "7.1.8"
-  sha256 "8fde8b9355f6a5095b871df255e7db15a1623608298c8a49946edf4e2e9831e9"
+  version "7.2.0"
+  sha256 "687ab2eb0da858f128f7a32ba54428253c0bce5f87baf6d273bb6ad711db13b1"
 
   url "https://github.com/richarvey/OmniMem/releases/download/v#{version}/OmniMem-#{version}-arm64.dmg",
       verified: "github.com/richarvey/OmniMem/"
